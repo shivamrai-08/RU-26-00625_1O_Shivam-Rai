@@ -4,7 +4,7 @@
 - **Roll Number:** RU-26-00625
 - **Course:** B.Tech CSE (Web Development Laboratory — RU-100-01-00002-V2)
 - **University:** Rungta International Skills University
-- **Instructor:** Pinky Patra Ma'am
+- **Instructor:** Pinki Patra Ma'am
 
 ## Units Overview
 - **Unit-1:** Personal Profile Webpage (HTML)
